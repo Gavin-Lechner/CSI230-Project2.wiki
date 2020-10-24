@@ -1,16 +1,16 @@
 ### Notes
-*[[Hour 1]] - Initial Setup and Research
+* [[Hour 1]] - Initial Setup and Research
 
-*[[Hours 2-3]] - Creating users and researching mailing
+* [[Hours 2-3]] - Creating users and researching mailing
 
-*[[Hour 4-5]] - Mailing and Setting up sstmp
+* [[Hour 4-5]] - Mailing and Setting up sstmp
 ### Sources
-*[[Random Password Generation]] - 
+* [[Random Password Generation]] - 
 
-*[[Openssl Password Encryption]]
+* [[Openssl Password Encryption]]
 
-*[[Checking Group Existance]]
+* [[Checking Group Existance]]
 
-*[[Useradd Functions]]
+* [[Useradd Functions]]
 
-*[[Email Functionality]]
+* [[Email Functionality]]
