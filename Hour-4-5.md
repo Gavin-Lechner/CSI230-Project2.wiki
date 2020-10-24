@@ -1,4 +1,4 @@
-*Using my mail [source]() I was able to set up the basic configs and with the sendmail function
+*Using my mail [source](https://github.com/Gavin-Lechner/CSI230-Project2/wiki/Email-Functionality) I was able to set up the basic configs and with the sendmail function
 
 *Had several issues with my hostname and figuring out how to get my localhost ipaddress. I was finally able to get it with ip addr and using the last line there. 
 
