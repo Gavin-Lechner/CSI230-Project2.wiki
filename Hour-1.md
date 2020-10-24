@@ -2,6 +2,9 @@
 
 * Next I setup pseudo-code throughout my [mailUsers](https://github.com/Gavin-Lechner/CSI230-Project2/blob/main/mailUsers.sh) script which will be my main script for the project
 
-* I have begun research on creating random passwords with openssl.
+* I have begun research on creating random passwords with OpenSSL.
 
-* Next I plan to set up intial code such as checking for root access and such.
+* Added checking for root access and checks for the CSI230 group to see if it exists or not.
+
+* To finish up hour one I added a loop that goes through the text file with my [email addresses](https://github.com/Gavin-Lechner/CSI230-Project2/blob/main/addresses.txt) I will then use it to loop through and create the new users.
+
