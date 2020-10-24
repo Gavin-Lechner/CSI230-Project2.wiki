@@ -1,7 +1,7 @@
 ### Notes
 *[[Hour 1]] - Initial Setup and Research
 
-*[[Hour 2-3]] - Creating users and researching mailing
+*[[Hours 2-3]] - Creating users and researching mailing
 
 *[[Hour 4]] - 
 ### Sources
