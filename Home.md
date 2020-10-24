@@ -3,7 +3,7 @@
 
 *[[Hours 2-3]] - Creating users and researching mailing
 
-*[[Hour 4]] - 
+*[[Hour 4-5]] - Mailing and Setting up sstmp
 ### Sources
 *[[Random Password Generation]] - 
 
