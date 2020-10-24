@@ -1,10 +1,16 @@
+### Notes
 *[[Hour 1]] - Initial Setup and Research
 
 *[[Hour 2-3]] - Creating users and researching mailing
 
-*[[Hour 3]] - 
-
 *[[Hour 4]] - 
+### Sources
+*[[Random Password Generation]] - 
 
-*[[Hour 5]] - 
+*[[Openssl Password Encryption]]
 
+*[[Checking Group Existance]]
+
+*[[Useradd Functions]]
+
+*[[Email Functionality]]
